@@ -28,6 +28,9 @@ public class TelaCadastro extends JFrame {
 
 	private TelaArea telaArea;
 	private JComboBox comboBox;
+	private JFrame telaAnterior;
+	
+
 	
 	
 	/**
@@ -51,7 +54,7 @@ public class TelaCadastro extends JFrame {
 	 */
 	public TelaCadastro() {
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		setBounds(100, 100, 450, 301);
+		setBounds(100, 100, 450, 512);
 		contentPane = new JPanel();
 		contentPane.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(contentPane);
@@ -104,6 +107,11 @@ public class TelaCadastro extends JFrame {
 		
 		comboBox = new JComboBox();
 		comboBox.setModel(new DefaultComboBoxModel(new String[] {"á vista", "cartão de credito", "cartão de debito"}));
+		comboBox.getSelectedItem().toString();
+		
+		comboBox.getSelectedItem().toString();
+		new TelaArea().setVisible(true);
+		
 		comboBox.setBounds(26, 155, 138, 22);
 		contentPane.add(comboBox);
 		
@@ -203,6 +211,12 @@ public class TelaCadastro extends JFrame {
 					JOptionPane.showMessageDialog(null, "Favor inserir o valor total.");
 				}
 				
+				
+				   
+
+				
+				
+
 			}
 		});
 		btnCadastrar.setBounds(157, 202, 109, 23);
